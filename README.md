@@ -2,7 +2,7 @@
 
 [![Rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hklkalok/emberline-watch-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 [![Reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hklkalok/emberline-watch-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![Competition](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hklkalok/emberline-watch-tactics/competition.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![Competition](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 
 A turn-based tactics game built for the make.fun bounty:
 https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
